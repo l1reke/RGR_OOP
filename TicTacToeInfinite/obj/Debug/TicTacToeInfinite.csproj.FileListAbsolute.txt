@@ -1,0 +1,9 @@
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\bin\Debug\TicTacToeInfinite.exe.config
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\bin\Debug\TicTacToeInfinite.exe
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\bin\Debug\TicTacToeInfinite.pdb
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.csproj.AssemblyReference.cache
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.Properties.Resources.resources
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.csproj.GenerateResource.cache
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.csproj.CoreCompileInputs.cache
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.exe
+C:\Users\hardz\source\repos\TicTacToeInfinite\TicTacToeInfinite\obj\Debug\TicTacToeInfinite.pdb
